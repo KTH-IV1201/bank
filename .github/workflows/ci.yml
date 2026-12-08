@@ -6,10 +6,9 @@ jobs:
   mvn-verify:
     name: run-mvn-install
     runs-on: ubuntu-latest
-    #container: eclipse-temurin:25-alpine
 
     env:
-      POSTGRES_TCP_ADDR: postgres
+      POSTGRES_TCP_ADDR: localhost
       POSTGRES_TCP_PORT: 5432
       SPRING_DATASOURCE_PASSWORD: postgres
 
