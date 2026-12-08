@@ -29,8 +29,8 @@ jobs:
 
     steps:
       - uses: actions/checkout@v3
-      - run: ./mvnw version
-      - run: ./mvnw verify
+      - run: ./mvn version
+      - run: ./mvn verify
 
       # Show results
       - run: ls target/site/
