@@ -1,4 +1,4 @@
-FROM eclipse-temurin:21-noble
+FROM eclipse-temurin:25-noble
 VOLUME /tmp
 ARG JAR_FILE
 COPY ${JAR_FILE} app.jar
